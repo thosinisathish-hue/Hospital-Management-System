@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Doctor portrait 3">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F5F3"/>
+      <stop offset="100%" stop-color="#CFE4FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="24" fill="url(#bg2)"/>
+  <circle cx="120" cy="120" r="94" fill="#FFFFFF" fill-opacity="0.55"/>
+  <path d="M72 104 C72 60, 168 60, 168 104 L172 148 C172 156, 162 162, 154 162 L86 162 C78 162, 68 156, 68 148 Z" fill="#1C1917"/>
+  <path d="M42 240 C44 185, 76 166, 120 166 C164 166, 196 185, 198 240 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M94 167 L120 212 L146 167 Z" fill="#0D9488"/>
+  <path d="M94 167 L78 205 L108 214 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M146 167 L162 205 L132 214 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="106" y="138" width="28" height="32" rx="12" fill="#C6865C"/>
+  <ellipse cx="120" cy="106" rx="36" ry="42" fill="#C6865C"/>
+  <path d="M82 100 C82 58, 158 58, 158 100 C150 82, 134 76, 120 76 C104 76, 90 83, 82 100 Z" fill="#1C1917"/>
+  <circle cx="106" cy="106" r="3.6" fill="#1E293B"/>
+  <circle cx="134" cy="106" r="3.6" fill="#1E293B"/>
+  
+  <path d="M108 124 Q120 133 132 124" fill="none" stroke="#9A5B43" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M84 176 C84 210, 156 210, 156 176" fill="none" stroke="#0F3A70" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="120" cy="214" r="8" fill="#0B63CE" stroke="#FFFFFF" stroke-width="2.5"/>
+  <rect x="150" y="198" width="24" height="16" rx="3" fill="#E6F0FA" stroke="#0B63CE" stroke-width="1.2"/>
+  <path d="M162 202 v8 M158 206 h8" stroke="#0B63CE" stroke-width="2" stroke-linecap="round"/>
+</svg>
